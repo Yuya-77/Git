@@ -13,4 +13,5 @@ git clone https://github.com/Yuya-77/Git.git
 - 默认分支：`main`
 - 初始化时间：2026-12-06
 苹果
-香蕉
+香蕉苹果
+草莓

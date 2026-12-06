@@ -1,2 +1,5 @@
 123apple
+<<<<<<< HEAD
 kajsidoaj
+=======
+>>>>>>> 79a2b0b (添加txt)
